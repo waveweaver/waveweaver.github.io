@@ -367,3 +367,4 @@ time{font-variant-numeric:tabular-nums}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .card:hover{transform:none}
 }
+.card h3{overflow-wrap:anywhere}

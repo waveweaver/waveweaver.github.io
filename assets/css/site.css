@@ -368,3 +368,9 @@ time{font-variant-numeric:tabular-nums}
   .card:hover{transform:none}
 }
 .card h3{overflow-wrap:anywhere}
+
+/* forked projects */
+.forks-head{margin-top:var(--s8)}
+.forks-title{font-family:var(--display);font-size:clamp(1.8rem,3vw,2.4rem);font-style:italic}
+.forks-grid{margin-top:var(--s5)}
+.card.fork h3{font-size:clamp(1.4rem,2vw,1.7rem)}
